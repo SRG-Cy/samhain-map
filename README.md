@@ -2,6 +2,8 @@
 
 Irish ghost and fairy stories from two public-domain books, put back on the map.
 
+**Live:** https://samhain-map.onrender.com/
+
 - Jeremiah Curtin's *Tales of the Fairies and of the Ghost World* (1895): 30 tales told to him by
   firesides in south-west Munster.
 - St John D. Seymour and Harry L. Neligan's *True Irish Ghost Stories* (1914): ghost accounts sent in
